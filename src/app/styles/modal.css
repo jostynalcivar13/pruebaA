@@ -1,0 +1,42 @@
+/* en tu-componente.component.css */
+
+/* El fondo oscuro semitransparente */
+.modal-overlay {
+    position: fixed; /* Posición fija para cubrir toda la pantalla */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Color negro con 60% de opacidad */
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    z-index: 1000; /* Asegura que esté por encima de otro contenido */
+  }
+  
+  /* La caja blanca del modal */
+  .modal-content {
+    background-color: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 90%;
+    max-width: 500px; /* Ancho máximo */
+    position: relative; /* Necesario para posicionar el botón de cerrar */
+  }
+  
+  /* El botón de cerrar (la 'X') */
+  .modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: #888;
+    cursor: pointer;
+  }
+  
+  .modal-close:hover {
+    color: #000;
+  }

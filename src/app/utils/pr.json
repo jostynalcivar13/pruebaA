@@ -1,0 +1,7 @@
+{
+  "nombre_usuario": "Jostyn Alcivar",
+  "id_funcion": 10,
+  "pelicula": "Dune: Parte Dos",
+  "sala": "A001",
+  "asientos": ["A3", "A4", "A5"]
+}

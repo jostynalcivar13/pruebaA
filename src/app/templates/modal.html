@@ -1,0 +1,17 @@
+<div class="modal-overlay" *ngIf="open" (click)="onOverlayClick()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <button class="modal-close" (click)="onCloseClick()">&times;</button>
+
+    <h2>Categorías</h2>
+
+    <ul *ngIf="categorias.length > 0; else sinDatos">
+      <li *ngFor="let cat of categorias">
+        {{ cat.nombre }} 
+      </li>
+    </ul>
+
+    <ng-template #sinDatos>
+      <p>No hay categorías disponibles.</p>
+    </ng-template>
+  </div>
+</div>
